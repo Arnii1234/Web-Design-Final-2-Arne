@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,700&display=swap');
+
+:root{
+--btn-padding: 0.5rem 1rem;
+}
+
+body{
+font-family: 'Roboto', sans-serif;
+background-color: #f8f9fa;
+}
+
+h1,h2,h3{
+font-family: 'Playfair Display', serif;
+}
+
+#logo{
+font-size: 2.5rem;
+color: #222;
+}
+
+p{
+font-size: 1.1rem;
+}
+
+.btn{
+padding: var(--btn-padding);
+font-weight: 700;
+font-style: normal;
+}
+
+h2{
+font-size: 2rem;
+}
+
+h3{
+font-size: 1.5rem;
+}
+
+.text-primary{
+text-shadow: 1px 1px 2px gray;
+}
+
+.text-success{
+text-transform: uppercase;
+}
+
+.container img{
+margin-bottom: 0.5rem;
+}
